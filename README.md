@@ -26,7 +26,7 @@
 
 ## 🧠 About Me
 
-- 🎓 **2nd Year Engineering Student** passionate about tech & innovation
+- 🎓 **3rd Year Engineering Student** passionate about tech & innovation
 - 🤖 Deeply interested in **AI & ML, Automation, Web Development & Data Science**
 - 🌱 Currently learning **LLMs, Marketing Strategy & Cloud Automation**
 - 💡 Love taking on **leadership roles**, working in teams & solving challenges creatively
